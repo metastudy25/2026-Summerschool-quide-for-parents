@@ -569,7 +569,7 @@
         <div class="lecture-info-item"><span class="li-icon">🎯</span><div><div class="li-label">대상</div><div class="li-val">중3 ~ 고등학생</div></div></div>
         <div class="lecture-info-item"><span class="li-icon">📅</span><div><div class="li-label">기간</div><div class="li-val">4주 / 1주 4~5시간 선택 수강</div></div></div>
         <div class="lecture-info-item"><span class="li-icon">💰</span><div><div class="li-label">수강료</div><div class="li-val">4시간(60,000원) ~ 5시간(75,000원)</div></div></div>
-        <div class="lecture-info-item"><span class="li-icon">📍</span><div><div class="li-label">장소</div><div class="li-val">이든관리형학습센터 · 이든X학원<br><span style="font-size:12px;color:var(--eden-muted);">미사강변대로 80 그린프라자 7층</span></div></div></div>
+        <div class="lecture-info-item"><span class="li-icon">📍</span><div><div class="li-label">장소</div><div class="li-val">이든관리형학습센터, 이든X학원<br><span style="font-size:12px;color:var(--eden-muted);">미사강변대로 80 그린프라자 7층</span></div></div></div>
       </div>
 
       <div class="instructor-box">
@@ -979,20 +979,15 @@
       submitTime:   new Date().toLocaleString('ko-KR')
     };
 
-    const SCRIPT_URL = 'YOUR_APPS_SCRIPT_WEB_APP_URL';
+    const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbx4GdWccnR0N2dXZVAHrAbb9jmYjavAdELpdsDoTrnrhaR6b7wJr5eyQ9mpYK6sEGHI/exec';
 
     try {
-      if (SCRIPT_URL === 'YOUR_APPS_SCRIPT_WEB_APP_URL') {
-        console.log('제출 데이터:', payload);
-        await new Promise(r => setTimeout(r, 800));
-      } else {
-        await fetch(SCRIPT_URL, {
-          method: 'POST',
-          mode: 'no-cors',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload)
-        });
-      }
+      await fetch(SCRIPT_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
       document.getElementById('formArea').style.display = 'none';
       document.getElementById('successArea').style.display = 'block';
     } catch (e) {
