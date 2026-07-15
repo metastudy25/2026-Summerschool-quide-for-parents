@@ -184,6 +184,37 @@
   }
   .welcome-text p { font-size: 13px; color: rgba(255,255,255,0.75); }
 
+  /* LECTURE CARD */
+  .lecture-hero {
+    background: linear-gradient(135deg, var(--eden-navy) 0%, #243564 100%);
+    border-radius: 10px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .lecture-title { font-size: 18px; font-weight: 900; color: var(--eden-gold); margin-bottom: 6px; letter-spacing: -0.3px; }
+  .lecture-sub { font-size: 13px; color: rgba(255,255,255,0.8); }
+
+  .lecture-info-grid {
+    display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px;
+  }
+  .lecture-info-item {
+    display: flex; align-items: flex-start; gap: 12px;
+    background: var(--eden-gray); border-radius: 8px; padding: 12px 14px;
+  }
+  .li-icon { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+  .li-label { font-size: 11px; font-weight: 700; color: var(--eden-muted); letter-spacing: 0.5px; margin-bottom: 2px; }
+  .li-val { font-size: 14px; font-weight: 600; color: var(--eden-navy); line-height: 1.5; }
+
+  .instructor-box {
+    background: linear-gradient(135deg, #f0d98a22 0%, #fdf9ee 100%);
+    border: 1.5px solid var(--eden-gold);
+    border-radius: 10px; padding: 16px;
+  }
+  .instructor-label { font-size: 11px; font-weight: 700; color: var(--eden-gold); letter-spacing: 1px; margin-bottom: 6px; }
+  .instructor-name { font-size: 17px; font-weight: 900; color: var(--eden-navy); margin-bottom: 8px; }
+  .instructor-career { list-style: none; margin-bottom: 10px; }
+  .instructor-career li { font-size: 13px; color: var(--eden-muted); padding: 2px 0 2px 14px; position: relative; }
+  .instructor-career li::before { content: '·'; position: absolute; left: 4px; color: var(--eden-gold); font-weight: 900; }
+  .instructor-ai { font-size: 13px; color: var(--eden-navy); line-height: 1.7; padding-top: 10px; border-top: 1px dashed #e0c87a; }
+
   /* ORIENTATION */
   .ori-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
   .ori-item {
@@ -357,10 +388,11 @@
         </div>
         <div class="ori-item">
           <div class="ori-badge">2차</div>
-          <div class="ori-date">썸머스쿨 시작 당일</div>
+          <div class="ori-date">썸머스쿨 시작 당일<br><small style="font-size:11px;color:var(--eden-muted);font-weight:400;">(시작일은 학교마다 다름)</small></div>
           <div class="ori-times">
-            <span>오전 중</span>
-            <span>오후 중</span>
+            <span>오전 09시</span>
+            <span>오후 2시</span>
+            <span>오후 8시</span>
           </div>
         </div>
       </div>
@@ -397,7 +429,7 @@
         <tr><th>의무 학습 시간</th><td><strong>08:00 ~ 22:00</strong> (월~토)</td></tr>
         <tr><th>점심 식사</th><td>70분 (각자 해결, 도시락 지참 가능)</td></tr>
         <tr><th>저녁 식사</th><td>70분 (각자 해결, 도시락 지참 가능)</td></tr>
-        <tr><th>22시 이후 연장</th><td>사전 신청자 한정</td></tr>
+        <tr><th>22시 이후 연장</th><td><span style="display:inline-block;background:var(--eden-navy);color:var(--eden-gold);font-weight:700;font-size:13px;padding:3px 12px;border-radius:20px;">사전 신청자 한정</span></td></tr>
       </table>
       <div class="notice-box navy" style="margin-top:14px;">
         <span>ℹ️</span>
@@ -515,6 +547,48 @@
     </div>
   </div>
 
+  <!-- 영어구문독해 특강 -->
+  <div class="card">
+    <div class="card-header"><span class="icon">📖</span> 2026 여름방학 영어구문독해 특강 안내</div>
+    <div class="card-body">
+
+      <div class="lecture-hero">
+        <div class="lecture-title">영어 문장, 이제 구조로 읽는다</div>
+        <div class="lecture-sub">천일문 1,000문장으로 완성하는 영어구문독해 특강</div>
+      </div>
+
+      <div class="notice-box navy" style="margin-bottom:16px;">
+        <span>✏️</span>
+        <span>문장을 통째로 외우는 시대는 끝났습니다.<br>
+        <strong>SD 구문도해 + J키 전지문 분석 · 영작</strong>으로<br>
+        문장의 뼈대가 보이면 독해가 달라집니다.<br>
+        <span style="color:#1a4480; font-size:13px;">문법의 기초가 없는 학생도 수강 가능합니다.</span></span>
+      </div>
+
+      <div class="lecture-info-grid">
+        <div class="lecture-info-item"><span class="li-icon">🎯</span><div><div class="li-label">대상</div><div class="li-val">중3 ~ 고등학생</div></div></div>
+        <div class="lecture-info-item"><span class="li-icon">📅</span><div><div class="li-label">기간</div><div class="li-val">4주 / 총 4~6시간 선택 수강</div></div></div>
+        <div class="lecture-info-item"><span class="li-icon">💰</span><div><div class="li-label">수강료</div><div class="li-val">4시간(60,000원) ~ 5시간(75,000원)</div></div></div>
+        <div class="lecture-info-item"><span class="li-icon">📍</span><div><div class="li-label">장소</div><div class="li-val">이든관리형학습센터, 이든X학원<br><span style="font-size:12px;color:var(--eden-muted);">미사강변대로 80 그린프라자 7층</span></div></div></div>
+      </div>
+
+      <div class="instructor-box">
+        <div class="instructor-label">👨‍🏫 강사 소개</div>
+        <div class="instructor-name">황붕주 원장</div>
+        <ul class="instructor-career">
+          <li>강남구청인강 강사</li>
+          <li>경향신문 모의고사 출제위원</li>
+          <li>대치동 황붕주영어학원 운영 (since 2001)</li>
+        </ul>
+        <div class="instructor-ai">
+          이든X학원의 <strong>AI 기반 초개인화 맞춤학습 시스템</strong>으로<br>
+          내 약점만 골라 집중 훈련합니다.
+        </div>
+      </div>
+
+    </div>
+  </div>
+
   <!-- 환불 규정 -->
   <div class="card">
     <div class="card-header"><span class="icon">💡</span> 환불 규정</div>
@@ -620,13 +694,14 @@
           <div class="radio-btn" style="border-radius:8px; padding:10px 16px;" onclick="selectRadio('oriGroup', this, '1차 - 7월 18일 오전 10시')"><input type="radio" name="ori"> 1차 · 7월 18일 (토) 오전 10시</div>
           <div class="radio-btn" style="border-radius:8px; padding:10px 16px;" onclick="selectRadio('oriGroup', this, '1차 - 7월 18일 오후 2시')"><input type="radio" name="ori"> 1차 · 7월 18일 (토) 오후 2시</div>
           <div class="radio-btn" style="border-radius:8px; padding:10px 16px;" onclick="selectRadio('oriGroup', this, '1차 - 7월 18일 오후 4시')"><input type="radio" name="ori"> 1차 · 7월 18일 (토) 오후 4시</div>
-          <div class="radio-btn" style="border-radius:8px; padding:10px 16px;" onclick="selectRadio('oriGroup', this, '2차 - 썸머스쿨 시작 당일 오전')"><input type="radio" name="ori"> 2차 · 썸머스쿨 시작 당일 오전</div>
-          <div class="radio-btn" style="border-radius:8px; padding:10px 16px;" onclick="selectRadio('oriGroup', this, '2차 - 썸머스쿨 시작 당일 오후')"><input type="radio" name="ori"> 2차 · 썸머스쿨 시작 당일 오후</div>
+          <div class="radio-btn" style="border-radius:8px; padding:10px 16px;" onclick="selectRadio('oriGroup', this, '2차 - 시작 당일 오전 09시')"><input type="radio" name="ori"> 2차 · 시작 당일 오전 09시 <span style="font-size:11px;color:var(--eden-muted);">(학교마다 시작일 다름)</span></div>
+          <div class="radio-btn" style="border-radius:8px; padding:10px 16px;" onclick="selectRadio('oriGroup', this, '2차 - 시작 당일 오후 2시')"><input type="radio" name="ori"> 2차 · 시작 당일 오후 2시</div>
+          <div class="radio-btn" style="border-radius:8px; padding:10px 16px;" onclick="selectRadio('oriGroup', this, '2차 - 시작 당일 오후 8시')"><input type="radio" name="ori"> 2차 · 시작 당일 오후 8시</div>
         </div>
       </div>
 
       <hr class="form-divider">
-      <div class="form-section-heading"><div class="form-section-num">3</div><div class="form-section-label">참여 일정</div></div>
+      <div class="form-section-heading"><div class="form-section-num">3</div><div class="form-section-label">썸머스쿨 참여 일정</div></div>
 
       <div class="form-group">
         <label>참여 시작일 <span class="req">*</span></label>
@@ -668,7 +743,7 @@
       </div>
 
       <hr class="form-divider">
-      <div class="form-section-heading"><div class="form-section-num">4</div><div class="form-section-label">연장학습 추가 신청</div></div>
+      <div class="form-section-heading"><div class="form-section-num">4</div><div class="form-section-label">22시 이후 연장학습 추가 신청</div></div>
 
       <div class="form-group">
         <label>22:00 이후 자율학습 연장 희망 <span class="req">*</span></label>
@@ -680,7 +755,26 @@
       </div>
 
       <hr class="form-divider">
-      <div class="form-section-heading"><div class="form-section-num">5</div><div class="form-section-label">전달 사항</div></div>
+      <hr class="form-divider">
+      <div class="form-section-heading"><div class="form-section-num">5</div><div class="form-section-label">영어구문독해 특강 신청</div></div>
+
+      <div style="background:var(--eden-gray); border-radius:8px; padding:12px 14px; margin-bottom:14px; font-size:13px; color:var(--eden-navy); line-height:1.8;">
+        📖 <strong>천일문 1,000문장으로 완성하는 영어구문독해 특강</strong><br>
+        대상: 중3~고등학생 · 4주 / 4~6시간 선택<br>
+        수강료: 4시간(60,000원) ~ 5시간(75,000원)
+      </div>
+
+      <div class="form-group">
+        <label>영어구문독해 특강 신청 여부 <span class="req">*</span></label>
+        <div class="radio-group" id="lectureGroup" style="flex-direction:column; gap:10px;">
+          <div class="radio-btn" style="border-radius:8px; padding:10px 16px;" onclick="selectRadio('lectureGroup', this, '신청 - 4시간 (60,000원)')"><input type="radio" name="lecture"> 신청 · 4시간 (60,000원)</div>
+          <div class="radio-btn" style="border-radius:8px; padding:10px 16px;" onclick="selectRadio('lectureGroup', this, '신청 - 5시간 (75,000원)')"><input type="radio" name="lecture"> 신청 · 5시간 (75,000원)</div>
+          <div class="radio-btn" style="border-radius:8px; padding:10px 16px;" onclick="selectRadio('lectureGroup', this, '미신청')"><input type="radio" name="lecture"> 미신청</div>
+        </div>
+      </div>
+
+      <hr class="form-divider">
+      <div class="form-section-heading"><div class="form-section-num">6</div><div class="form-section-label">전달 사항</div></div>
 
       <div class="form-group">
         <label>학생에게 미리 알려주고 싶은 것 또는 이든에 바라는 내용<span class="req">*</span></label>
@@ -850,6 +944,7 @@
     if (!radioValues['oriGroup']) return '오리엔테이션 참석 일정을 선택해 주세요.';
     if (!checkValues['daysGroup'] || checkValues['daysGroup'].length === 0) return '등원 가능 요일을 선택해 주세요.';
     if (!radioValues['extendGroup']) return '22시 이후 연장 여부를 선택해 주세요.';
+    if (!radioValues['lectureGroup']) return '영어구문독해 특강 신청 여부를 선택해 주세요.';
     return null;
   }
 
@@ -877,6 +972,7 @@
       startDate:    document.getElementById('startDate').value.trim(),
       endDate:      document.getElementById('endDate').value.trim(),
       oriSession:   radioValues['oriGroup'] || '',
+      lectureApply: radioValues['lectureGroup'] || '',
       days:         (checkValues['daysGroup'] || []).join(', '),
       extend:       radioValues['extendGroup'] || '',
       message:      document.getElementById('message').value.trim(),
